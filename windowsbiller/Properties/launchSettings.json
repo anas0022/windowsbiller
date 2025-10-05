@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "windowsbiller (Package)": {
+      "commandName": "MsixPackage"
+    },
+    "windowsbiller (Unpackaged)": {
+      "commandName": "Project"
+    }
+  }
+}

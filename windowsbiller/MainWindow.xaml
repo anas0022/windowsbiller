@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Window
+    x:Class="windowsbiller.MainWindow"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:local="using:windowsbiller"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    mc:Ignorable="d"
+    Title="windowsbiller" >
+    
+    <Grid VerticalAlignment="Stretch" HorizontalAlignment="Stretch" Background="White" >
+        <StackPanel VerticalAlignment="Center" HorizontalAlignment="Center" Padding="2" Height="200px" Width="200px">
+            <Border BorderBrush="Black" BorderThickness="1">
+                
+            </Border>
+        </StackPanel>
+      
+    </Grid>
+  
+</Window>
